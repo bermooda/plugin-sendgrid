@@ -5,3 +5,5 @@ SendGrid email provider plugin for bermooda. Only one email provider plugin shou
 ```bash
 bermooda plugin add @bermooda/plugin-sendgrid --enable
 ```
+
+> **Note:** npm publish for this package is pending.
