@@ -17,5 +17,15 @@
   "license": "MIT",
   "files": [
     "**/*"
-  ]
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bermooda/plugin-sendgrid.git"
+  },
+  "homepage": "https://github.com/bermooda/plugin-sendgrid",
+  "bugs": "https://github.com/bermooda/plugin-sendgrid/issues"
 }
