@@ -2,6 +2,7 @@
   "name": "@bermooda/plugin-sendgrid",
   "version": "0.1.0",
   "description": "Send transactional email through SendGrid. Only one email provider plugin can be active at a time.",
+  "type": "module",
   "bermooda": {
     "title": "SendGrid",
     "slug": "sendgrid",
